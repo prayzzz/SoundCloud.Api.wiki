@@ -32,19 +32,19 @@ Extract the *AccessToken* from the `code` parameter and use it to create a `Soun
 *Note:*
 The *RedirectUri* must match the one you entered while registering your application.
 
-**Web-Applications**
+**Web Applications**
 
 Using this workflow in web-applications should be no problem, since it's also web based.
 I don't have a sample for this so far. Feel free to create one!
 
-** Desktop Applications**
+**Desktop Applications**
 
 Using this workflow for desktop-applications is a bit tricky. You need to register a custom protocol scheme.
 [Here](https://msdn.microsoft.com/en-us/library/aa767914.aspx) is described how to do this.
 I made my application a Single-Instance-Application so the *AccessToken* from SoundCloud gets passed into the currently running instance.
 If you know another way to pass the *AccessToken* into a running application, tell me!
 
-** Mobile Applications**
+**Mobile Applications**
 
 Unfortunatly this is no portable library at the moment.
 
